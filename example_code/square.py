@@ -1,2 +1,2 @@
-def square(x):
-    return x^2
+def square(X):
+    return X ^ 2
